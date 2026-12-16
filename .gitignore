@@ -1,0 +1,17 @@
+# Original forensic evidence
+*.eml
+*.msg
+*.bin
+*.iso
+*.pcap
+*.pcapng
+
+# Raw and unsanitized artifacts
+evidence/
+analysis/
+raw/
+private/
+hex.txt
+strings.txt
+*unredacted*
+*unsanitized*
