@@ -1,10 +1,16 @@
-[README.md](https://github.com/user-attachments/files/36468261/README.md)
 # Email Phishing Forensic Investigation
+
 **Case ID:** PHISH-2026-1216-001  
-**Investigation date:** 16 December 2026 (PST / UTC)  
+**Investigation date:** December 16, 2026  
 **Report version:** 1.0 | Sanitized portfolio edition  
-**Analyst role:** SOC Level 1 / independent lab investigation  
+**Analyst role:** Independent cybersecurity investigation (SOC Level 1 methodology)  
 **Status:** Static analysis complete; remediation not independently verified
+
+## Supporting Documentation
+
+- [PDF Forensic Investigation Report](PHISH-2026-1216-001.pdf)
+- [Sanitized PowerShell Analysis Transcript](documentation/02-powershell-transcript-sanitized.md)
+- [Kali Linux Forensic Verification](documentation/01-final-forensic-verification-redacted.png)
 
 ## 1. Executive summary & scope
 
